@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Voltorb Flip Mini</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-container">
+      <h1>Voltorb Flip</h1>
+
+      <div id="status">Cargando partida...</div>
+
+      
+      <div id="board" class="grid"></div>
+      
+      <div class="toolbar">
+        <div class="tool active" id="tool-flip" onclick="setMode('flip')">
+          <span class="icon">🔍</span>
+          <span class="label">Girar</span>
+        </div>
+        <div class="tool" id="tool-0" onclick="setMode('mark-0')">
+          <span class="icon">💣</span>
+          <span class="label">Marcar</span>
+        </div>
+        <div class="tool" id="tool-1" onclick="setMode('mark-1')">
+          <span class="icon">1</span>
+          <span class="label">Marcar</span>
+        </div>
+        <div class="tool" id="tool-2" onclick="setMode('mark-2')">
+          <span class="icon">2</span>
+          <span class="label">Marcar</span>
+        </div>
+        <div class="tool" id="tool-3" onclick="setMode('mark-3')">
+          <span class="icon">3</span>
+          <span class="label">Marcar</span>
+        </div>
+      </div>
+
+      <!-- <button onclick="currentLevel=1; initGame()">Reiniciar Todo</button>
+ -->
+      <div id="level-overlay" class="overlay hidden">
+        <div class="overlay-content">
+          <p>¡NIVEL COMPLETADO!</p>
+          <p>Bombas desactivadas.</p>
+          <p>Pasando al siguiente nivel...</p>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
